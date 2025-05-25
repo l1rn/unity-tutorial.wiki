@@ -47,5 +47,4 @@ git clone https://github.com/l1rn/unity-tutorial.git
 > ❗ Никаких лицензий нет, все Open Source используйте этот сайт в любых своих целях
 
 ## 🛣️ Начало пути
-<a href="https://example.com/prev"><img src="https://img.shields.io/badge/Назад-dd4b39?style=for-the-badge&logo=arrowleft" alt="Назад"></a>  
-<a href="https://example.com/next"><img src="https://img.shields.io/badge/Вперёд-00aaff?style=for-the-badge&logo=arrowright" alt="Вперёд"></a>
+<a href="https://github.com/l1rn/unity-tutorial/wiki/%F0%9F%8E%AE-%D0%9E%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-Unity-(1.2)"><img src="https://img.shields.io/badge/Вперёд-00aaff?style=for-the-badge&logo=arrowright" alt="Вперёд"></a>
