@@ -60,7 +60,7 @@ git clone https://github.com/l1rn/unity-tutorial.git
 <br>
 <br>
 <div align="center">
-<a href="https://github.com/l1rn/unity-tutorial">
+<a href="https://github.com/l1rn">
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" width="120">
 </a>
 <a href="https://ugkp.ru/">
