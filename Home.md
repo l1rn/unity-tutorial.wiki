@@ -47,4 +47,17 @@ git clone https://github.com/l1rn/unity-tutorial.git
 > ❗ Никаких лицензий нет, все Open Source используйте этот сайт в любых своих целях
 
 ## 🛣️ Начало пути
-<a href="https://github.com/l1rn/unity-tutorial/wiki/%F0%9F%8E%AE-%D0%9E%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-Unity-(1.2)"><img src="https://img.shields.io/badge/Вперёд-00aaff?style=for-the-badge&logo=arrowright" alt="Вперёд"></a>
+<div align="center"> 
+<a href="https://github.com/l1rn/unity-tutorial/wiki/%F0%9F%8E%AE-%D0%9E%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-Unity-(1.2)"><img src="https://img.shields.io/badge/Начать-00aaff?style=for-the-badge&logo=arrowright" alt="Начать" width="200"></a>
+</div>
+<br>
+<br>
+<br>
+<div align="center">
+<a href="https://github.com/l1rn/unity-tutorial">
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" width="120">
+</a>
+<a href="https://ugkp.ru/">
+  <img src="https://img.shields.io/badge/Ползунова-FFD700?style=for-the-badge" width="130">
+</a>
+</div>
