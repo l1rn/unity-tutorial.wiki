@@ -42,8 +42,8 @@ git clone https://github.com/l1rn/unity-tutorial.git
 - [A Step-by-Step Guide: Deploying on Netlify](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
 - [Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 ### 5. Если все получилось там у вас будет хостинг
-- Example: [unity-tutorial.netlify.app]()
-- Example: [l1rn.github.io/unity-tutorial]()
+- Example: [unity-tutorial.netlify.app]([https://unity-tutorial.netlify.app)
+- Example: [l1rn.github.io/unity-tutorial](https://l1rn.github.io/unity-tutorial)
 > ❗ Никаких лицензий нет, все Open Source используйте этот сайт в любых своих целях
 
 ## 🛣️ Начало пути
